@@ -1,62 +1,62 @@
 [
- [
-  "draw",
-  "Draw Collab / Artemis",
-  "Real-time collaborative canvas, synced across every open tab.",
-  true
- ],
- [
-  "farmtotable",
-  "Farm-to-table",
-  "A digital marketplace built for the Philippine Department of Agriculture.",
-  true
- ],
- [
-  "mfs",
-  "Project MFS",
-  "Next-word prediction with N-gram, FFNN, and RNN",
-  false
- ],
- [
-  "palayok",
-  "Palayok",
-  "Connecting UP Los Baños residents to share surplus food.",
-  true
- ],
- [
-  "hugot",
-  "Hugot Hanay",
-  "A cryptic word game that treats Filipino as a language of its own.",
-  true
- ],
- [
-  "aerio",
-  "Aerio Katharos",
-  "Simplex optimization for the cheapest path to a pollution target.",
-  true
- ],
- [
-  "chef",
-  "Chef Bot",
-  "LLM-powered recipe suggestions from whatever’s left in the fridge.",
-  true
- ],
- [
-  "gloflex",
-  "GLOFLEX",
-  "A wearable that turns sign gestures into speech.",
-  false
- ],
- [
-  "hospital",
-  "Hospital Logbook",
-  "A desktop system for managing hospital staff, patients, and lab records.",
-  false
- ],
- [
-  "weather",
-  "Weather Program",
-  "Live weather lookup with a forecast for the next few hours.",
-  true
- ]
+  [
+    "draw",
+    "Draw Collab / Artemis",
+    "Real-time collaborative canvas, synced across every open tab.",
+    true
+  ],
+  [
+    "farmtotable",
+    "Farm-to-table",
+    "A digital marketplace built for the Philippine Department of Agriculture.",
+    true
+  ],
+  [
+    "mfs",
+    "Project MFS",
+    "Next-word prediction with N-gram, FFNN, and RNN",
+    false
+  ],
+  [
+    "palayok",
+    "Palayok",
+    "Connecting UP Los Baños residents to share surplus food.",
+    true
+  ],
+  [
+    "hugot",
+    "Hugot Hanay",
+    "A cryptic word game that treats Filipino as a language of its own.",
+    true
+  ],
+  [
+    "aerio",
+    "Aerio Katharos",
+    "Simplex optimization for the cheapest path to a pollution target.",
+    true
+  ],
+  [
+    "chef",
+    "Chef Bot",
+    "LLM-powered recipe suggestions from whatever’s left in the fridge.",
+    true
+  ],
+  [
+    "gloflex",
+    "GLOFLEX",
+    "A wearable that turns sign gestures into speech.",
+    false
+  ],
+  [
+    "hospital",
+    "Hospital Logbook",
+    "A desktop system for managing hospital staff, patients, and lab records.",
+    false
+  ],
+  [
+    "weather",
+    "Weather Program",
+    "Live weather lookup with a forecast for the next few hours.",
+    true
+  ]
 ]
