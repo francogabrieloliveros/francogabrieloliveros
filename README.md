@@ -1,98 +1,97 @@
-<h1 align="center">Hi 👋, I'm Franco</h1>
+<h1 align="center">Franco Gabriel Oliveros</h1>
 
-<h3 align="center">Full-stack Software Developer In Progress!</h3>
+<p align="center"><b>Software and AI engineer · BS Computer Science, UP Los Baños</b></p>
+
+<p align="center">I build full-stack applications with high-concurrency backends and AI automation pipelines.</p>
 
 <p align="center">
-I am very interested in software engineering, especially the front-end stuff. However, I am trying to delve into back-end as well. Currently, I am looking for internships to learn how other people code and gain some experience. I really love learning new things so I really appreciate it if you can connect with me!!
+  <img src="https://avatars.githubusercontent.com/u/194673186?v=4" width="180" alt="Franco Gabriel Oliveros">
+</p>
+
+<p align="center">
+  <a href="https://www.franco-oliveros.dev/"><img src="https://img.shields.io/badge/Portfolio-18181b?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/franco-gabriel-p-oliveros"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:francogabrieloliveros@gmail.com"><img src="https://img.shields.io/badge/Email-18181b?style=for-the-badge" alt="Email"></a>
+  <a href="https://docs.google.com/document/d/1G2GXFNm6qHIa0vHiGjSDWS9Tx-2MzIKfzlE7qChG1xI/edit?usp=sharing"><img src="https://img.shields.io/badge/Resume-18181b?style=for-the-badge" alt="Resume"></a>
 </p>
 
 ---
 
-<h3 align="left">Socials</h3>
+## Projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/franco-gabriel-p-oliveros/) [![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:francogabrieloliveros@gmail.com) [![Resume](https://img.shields.io/badge/Resume-%230052CC.svg?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://docs.google.com/document/d/1G2GXFNm6qHIa0vHiGjSDWS9Tx-2MzIKfzlE7qChG1xI/edit?usp=sharing)
+Proof of work: what I've built and what I'm building now.
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Languages</h3>
-      <p align="left">
-        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-        </a>
-        <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-        </a>
-        <a href="https://www.python.org" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-        </a>
-        <a href="https://dart.dev" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/>
-        </a>
-        <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-        </a>
-        <a href="https://www.java.com" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-        </a>
-        <a href="https://www.r-project.org/" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="r" width="40" height="40"/>
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Front-end</h3>
-      <p align="left">
-        <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-        </a>
-        <a href="https://flutter.dev" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/>
-        </a>
-        <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-        </a>
-      </p>
-    </td>
-  </tr>
+**Building now:** my [portfolio](https://www.franco-oliveros.dev/) ([code](https://github.com/francogabrieloliveros/portfolio))
 
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Back-end</h3>
-      <p align="left">
-        <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-        </a>
-        <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-        </a>
-        <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/>
-        </a>
-        <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="express" width="40" height="40"/>
-        </a>
-        <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Tools</h3>
-      <p align="left">
-        <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-        </a>
-        <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-        </a>
-        <a href="https://github.com/features/actions" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/github/github-tile.svg" alt="github actions" width="40" height="40"/>
-        </a>
-        <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-        </a>
-      </p>
-    </td>
-  </tr>
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="https://www.franco-oliveros.dev/_next/image?url=%2Fdraw.png&w=1080&q=75" alt="Draw Collab cover">
+<h3>Draw Collab / Artemis</h3>
+<p>Real-time collaborative drawing. A Socket.IO event layer keeps strokes in order and replays the canvas to late joiners.</p>
+<p><b>50+</b> concurrent users · <b>&lt;200ms</b> sync · <b>zero</b> state loss on join</p>
+<p><sub>NestJS, Next.js, Redis, PostgreSQL</sub></p>
+<p><a href="https://github.com/francogabrieloliveros/collaborative-drawing-app-client">GitHub</a> · <a href="https://collaborative-drawing-app-client.vercel.app/">Live</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="https://www.franco-oliveros.dev/_next/image?url=%2Ffarmtotable.png&w=1080&q=75" alt="Farm-to-table cover">
+<h3>Farm-to-table</h3>
+<p>A marketplace developed for the Department of Agriculture, connecting Filipino producers directly with citizens.</p>
+<p><sub>TypeScript, Express, React, Docker</sub></p>
+<p><a href="https://github.com/francogabrieloliveros/farm-to-table">GitHub</a> · <a href="https://farm-to-table-omega.vercel.app/">Live</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://www.franco-oliveros.dev/_next/image?url=%2Fpalayok.png&w=1080&q=75" alt="Palayok cover">
+<h3>Palayok</h3>
+<p>A mobile app where UP Los Baños residents share surplus food and ingredients.</p>
+<p><sub>Dart, Flutter, Firebase, GitHub Actions</sub></p>
+<p><a href="https://github.com/francogabrieloliveros/palayok">GitHub</a> · <a href="https://drive.google.com/file/d/1vRMZ6n-WfOYVfO38s8PwoGG8_dqV3tdp/view?usp=sharing">Live</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="https://www.franco-oliveros.dev/_next/image?url=%2Fmfs.png&w=1080&q=75" alt="Project MFS cover">
+<h3>Project MFS</h3>
+<p>Next-word prediction and sentence completion with N-grams, feed-forward and recurrent networks in raw NumPy.</p>
+<p><sub>Python, NumPy</sub></p>
+<p><a href="https://github.com/francogabrieloliveros/project-mfs">GitHub</a></p>
+</td>
+</tr>
 </table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+| Project | What it does | Links |
+|---|---|---|
+| Hugot Hanay | Filipino wordplay puzzle | [GitHub](https://github.com/francogabrieloliveros/hugot-hanay) · [Live](https://hugot-hanay.vercel.app/) |
+| Aerio Katharos | Simplex cost minimization for pollutant reduction | [GitHub](https://github.com/francogabrieloliveros/greenvale-pollutant-reduction-project) · [Live](https://greenvale-pollutant-reduction-proje.vercel.app/) |
+| Chef Bot | Recipe ideas from your ingredients, using Mistral AI | [GitHub](https://github.com/francogabrieloliveros/chef_bot) · [Live](https://chef-bot-three.vercel.app/) |
+| GLOFLEX | Glove-gesture-to-speech assistive device | [GitHub](https://github.com/francogabrieloliveros/gloflex) |
+| Hospital Logbook | JavaFX hospital records and activity log | [GitHub](https://github.com/francogabrieloliveros/CMSC22_FINAL_PROJECT) |
+| Weather Program | City weather and short-term forecast | [GitHub](https://github.com/francogabrieloliveros/weather_program) · [Live](https://weather-program-steel.vercel.app/) |
+
+</details>
+
+---
+
+## Activity
+
+The numbers behind the work, refreshed daily.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img src="./assets/activity-light.svg" width="100%" alt="GitHub stats, streaks and contribution graph">
+</picture>
+
+---
+
+## Toolbox
+
+**Backend:** NestJS, Node.js, Express, Socket.IO, Redis, PostgreSQL, MySQL, MongoDB, Firebase<br>
+**AI:** RAG, MCP, vector databases, LangChain / LangGraph, Vercel AI SDK, n8n, Claude Code<br>
+**Frontend:** Next.js, React, Flutter, Tailwind CSS<br>
+**Tools:** Git, Docker, GitHub Actions, Linux
+
+> "If it runs, don't touch it. If it doesn't, it's probably because you touched it."
